@@ -12,7 +12,7 @@ Data Analytics & AI intern — I turn data into dashboards, forecasts and decisi
 
 ### Skills
 **Data:** SQL · Python (Pandas, NumPy) · Excel · Power BI · Tableau · Data Visualisation · Dashboard Development
-**Dev:** Python · Java · C · HTML/CSS/JavaScript · React · Firebase · Git/GitHub · VS Code
+**Dev:** Python · Java · C · HTML/CSS/JavaScript · React · Node.js · Firebase · Git/GitHub · VS Code
 
 ### Featured project
 **HRMS Portal** — Employee, leave, payroll & recruitment modules with role-based access control and real-time Firestore dashboards. Built with React + Firebase.
