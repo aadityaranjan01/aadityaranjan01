@@ -23,5 +23,5 @@ Data Analytics & AI Intern | Full Stack Developer
 - Sharpening SQL, Python, React and dashboard storytelling
 
 ### Connect
-- Email: btech25001.23@bitmesra.ac.in
+- Email: aadityakrranjan76@gmail.com
 - LinkedIn: https://www.linkedin.com/in/aaditya-kumar-ranjan-2b7b70290
