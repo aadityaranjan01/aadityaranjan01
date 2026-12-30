@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Aaditya Kumar Ranjan 👋
 
-<!--
-**aadityaranjan01/aadityaranjan01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Tech AI/AIML '27 · BIT Mesra, Jaipur Campus**
+Data Analytics & AI intern — I turn data into dashboards, forecasts and decisions.
 
-Here are some ideas to get you started:
+### About me
+- 🎓 B.Tech in Artificial Intelligence / AIML, graduating 2027
+- 📊 Data Analytics Intern @ Botree Software, Bengaluru (Jun–Jul 2025) — time-series forecasting, model comparison, data preprocessing
+- 🤖 AI Intern @ Oval Projects (Jun–Jul 2026) — AI digitisation, efficiency, transparency & audit compliance
+- 🏆 Smart India Hackathon 2024 — Top 5 college team
+- 🌱 NSS, BIT Mesra Jaipur
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+**Data:** SQL · Python (Pandas, NumPy) · Excel · Power BI · Tableau · Data Visualisation · Dashboard Development
+**Dev:** Python · Java · C · HTML/CSS/JavaScript · React · Firebase · Git/GitHub · VS Code
+
+### Featured project
+**HRMS Portal** — Employee, leave, payroll & recruitment modules with role-based access control and real-time Firestore dashboards. Built with React + Firebase.
+
+### Currently
+- 🔭 Looking for Data Analyst / AI internship opportunities
+- 📈 Sharpening SQL, Python and dashboard storytelling
+
+### Connect
+- 📧 btech25001.23@bitmesra.ac.in
+- 💼 LinkedIn: https://www.linkedin.com/in/aaditya-kumar-ranjan-2b7b70290
